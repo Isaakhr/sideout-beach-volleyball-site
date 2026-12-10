@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B3C49">
+  <meta name="description" content="Privacy Policy for SideOut Beach Volleyball on Meta Quest (com.isaakhr.vrvolleyball).">
+  <title>Privacy Policy — SideOut Beach Volleyball</title>
+  <style>
+    :root {
+      --deep-teal: #0B3C49;
+      --deep-teal-dark: #072832;
+      --deep-teal-card: rgba(11, 60, 73, 0.92);
+      --aqua: #19D3C5;
+      --aqua-soft: rgba(25, 211, 197, 0.16);
+      --mango: #FFB627;
+      --mango-soft: rgba(255, 182, 39, 0.16);
+      --flamingo: #FF4F79;
+      --cream: #FFF4E0;
+      --cream-muted: #E3D7C3;
+      --border-gel: rgba(255, 244, 224, 0.22);
+      --shadow: 0 18px 42px rgba(4, 22, 28, 0.42);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--cream);
+      background-color: var(--deep-teal-dark);
+      background-image:
+        radial-gradient(circle at 14% 8%, rgba(255, 182, 39, 0.24) 0%, transparent 42%),
+        radial-gradient(circle at 86% 12%, rgba(25, 211, 197, 0.22) 0%, transparent 44%),
+        radial-gradient(circle at 82% 88%, rgba(255, 79, 121, 0.14) 0%, transparent 46%),
+        linear-gradient(180deg, #0D4655 0%, #0B3C49 38%, #072832 100%);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--aqua);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--mango);
+    }
+
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    /* Sunset Aero Hero Gel Header */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.04) 24%, rgba(11, 60, 73, 0.94) 52%, rgba(7, 40, 50, 0.98) 100%);
+      border: 1px solid var(--border-gel);
+      border-top: 2px solid rgba(255, 244, 224, 0.42);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 92% 18%, rgba(255, 182, 39, 0.25) 0%, transparent 32%),
+        radial-gradient(circle at 80% 34%, rgba(25, 211, 197, 0.18) 0%, transparent 28%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .ball-badge {
+      width: 52px;
+      height: 52px;
+      flex: 0 0 52px;
+      border-radius: 50%;
+      background: linear-gradient(150deg, #FFE184 0%, var(--mango) 55%, #E88B14 100%);
+      border: 2px solid var(--cream);
+      box-shadow: inset 0 6px 10px rgba(255, 255, 255, 0.55), 0 6px 18px rgba(0, 0, 0, 0.3);
+      display: grid;
+      place-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--deep-teal-dark);
+      background: linear-gradient(180deg, #5BF0E5 0%, var(--aqua) 100%);
+      padding: 4px 12px;
+      border-radius: 999px;
+      box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.55);
+    }
+
+    h1 {
+      margin: 6px 0 6px;
+      font-size: clamp(1.8rem, 4.5vw, 2.55rem);
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      font-weight: 900;
+      color: var(--cream);
+      text-shadow: 0 2px 10px rgba(4, 22, 28, 0.45);
+    }
+
+    .subtitle {
+      margin: 0 0 18px;
+      font-size: 1.05rem;
+      color: var(--cream-muted);
+      max-width: 64ch;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.88rem;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(7, 40, 50, 0.72);
+      border: 1px solid rgba(25, 211, 197, 0.35);
+      color: var(--cream);
+    }
+
+    .pill strong {
+      color: var(--mango);
+      font-weight: 700;
+    }
+
+    /* Quick Facts Grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 12px;
+      margin: 22px 0 26px;
+    }
+
+    .summary-tile {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.11) 0%, rgba(11, 60, 73, 0.88) 30%, rgba(7, 40, 50, 0.94) 100%);
+      border: 1px solid var(--border-gel);
+      border-top: 2px solid rgba(25, 211, 197, 0.55);
+      border-radius: var(--radius-md);
+      padding: 16px 16px 15px;
+      box-shadow: 0 8px 20px rgba(4, 22, 28, 0.25);
+    }
+
+    .summary-tile .label {
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--aqua);
+      margin-bottom: 4px;
+    }
+
+    .summary-tile .value {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--cream);
+      margin-bottom: 4px;
+    }
+
+    .summary-tile p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--cream-muted);
+      line-height: 1.45;
+    }
+
+    /* Table of Contents */
+    .toc {
+      background: rgba(7, 40, 50, 0.75);
+      border: 1px solid var(--border-gel);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      margin-bottom: 24px;
+    }
+
+    .toc-title {
+      margin: 0 0 10px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--mango);
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 20px;
+      font-size: 0.94rem;
+    }
+
+    /* Main Content Gel Sections */
+    .section-card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.09) 0%, var(--deep-teal-card) 14%, rgba(8, 44, 54, 0.96) 100%);
+      border: 1px solid var(--border-gel);
+      border-top: 2px solid rgba(255, 244, 224, 0.32);
+      border-radius: var(--radius-lg);
+      padding: 26px 26px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 12px 28px rgba(4, 22, 28, 0.28);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.32rem;
+      line-height: 1.25;
+      color: var(--mango);
+      font-weight: 800;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    h2 .num {
+      font-size: 0.84rem;
+      font-weight: 900;
+      color: var(--deep-teal-dark);
+      background: var(--aqua);
+      padding: 2px 9px;
+      border-radius: 999px;
+      flex: 0 0 auto;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.04rem;
+      color: var(--aqua);
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--cream);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 7px;
+      color: var(--cream);
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: #FFFFFF;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 0.88em;
+      background: rgba(7, 40, 50, 0.9);
+      border: 1px solid rgba(25, 211, 197, 0.3);
+      color: #A9F7F0;
+      padding: 2px 6px;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+
+    .callout {
+      margin: 14px 0;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--aqua-soft);
+      border: 1px solid rgba(25, 211, 197, 0.42);
+      border-left: 4px solid var(--aqua);
+    }
+
+    .callout-warm {
+      background: var(--mango-soft);
+      border: 1px solid rgba(255, 182, 39, 0.45);
+      border-left: 4px solid var(--mango);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-gel);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.93rem;
+      background: rgba(7, 40, 50, 0.72);
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 13px;
+      border-bottom: 1px solid rgba(255, 244, 224, 0.14);
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--mango);
+      font-weight: 800;
+      background: rgba(7, 40, 50, 0.95);
+      font-size: 0.84rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 244, 224, 0.18);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--cream-muted);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      color: var(--cream);
+      background: rgba(25, 211, 197, 0.18);
+      border: 1px solid rgba(25, 211, 197, 0.45);
+    }
+
+    .back-link:hover,
+    .back-link:focus-visible {
+      background: rgba(255, 182, 39, 0.22);
+      border-color: var(--mango);
+      color: var(--cream);
+    }
+
+    @media (max-width: 600px) {
+      .wrap {
+        padding: 16px 12px 48px;
+      }
+
+      .hero,
+      .section-card {
+        padding: 20px 16px;
+        border-radius: 18px;
+      }
+
+      h2 {
+        font-size: 1.18rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="brand-row">
+          <div class="ball-badge" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="#0B3C49" stroke-width="2.8" fill="#FFB627"/>
+              <path d="M9 14C17 17 24 23 27 43" stroke="#0B3C49" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M18 5C25 13 30 22 31 41" stroke="#0B3C49" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M6 27C16 24 29 21 42 15" stroke="#0B3C49" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M22 4C28 11 36 16 44 23" stroke="#0B3C49" stroke-width="2.5" stroke-linecap="round"/>
+              <ellipse cx="17" cy="13" rx="6" ry="3" transform="rotate(-24 17 13)" fill="#FFF4E0" fill-opacity="0.65"/>
+            </svg>
+          </div>
+          <div>
+            <span class="eyebrow">Privacy Policy</span>
+          </div>
+        </div>
+        <h1>SideOut Beach Volleyball</h1>
+        <p class="subtitle">
+          Plain-language privacy disclosures for <strong>SideOut Beach Volleyball</strong> on Meta Quest.
+          We built the game to work offline on your headset without accounts, ads, or analytics trackers.
+        </p>
+        <div class="meta-pills">
+          <span class="pill"><strong>Effective Date:</strong> December 9, 2026</span>
+          <span class="pill"><strong>App ID:</strong> <code>com.isaakhr.vrvolleyball</code></span>
+          <span class="pill"><strong>Platform:</strong> Meta Quest (Meta Horizon Store)</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="summary-grid" aria-label="Privacy at a glance">
+      <div class="summary-tile">
+        <div class="label">Personal Data</div>
+        <div class="value">None Collected</div>
+        <p>No accounts, names, emails, ad IDs, or developer analytics servers.</p>
+      </div>
+      <div class="summary-tile">
+        <div class="label">Game Storage</div>
+        <div class="value">On-Device Only</div>
+        <p>Settings, AI bot profiles, and match logs stay inside your headset.</p>
+      </div>
+      <div class="summary-tile">
+        <div class="label">XR Sensors</div>
+        <div class="value">Controllers &amp; Head Only</div>
+        <p>No microphone, camera, passthrough, eye, face, or body tracking.</p>
+      </div>
+      <div class="summary-tile">
+        <div class="label">Multiplayer</div>
+        <div class="value">Optional Direct P2P</div>
+        <p>Offline by default; optional direct UDP link with no central server.</p>
+      </div>
+    </section>
+
+    <nav class="toc" aria-label="Table of contents">
+      <div class="toc-title">On This Page</div>
+      <ol>
+        <li><a href="#who-we-are">Scope &amp; Developer Info</a></li>
+        <li><a href="#data-not-collected">Data We Do Not Collect</a></li>
+        <li><a href="#local-storage">Data Stored Locally on Your Device</a></li>
+        <li><a href="#xr-inputs">Headset &amp; Controller Input Processing</a></li>
+        <li><a href="#multiplayer">Optional Multiplayer &amp; Network Data</a></li>
+        <li><a href="#platform-third-parties">Meta Platform &amp; Third Parties</a></li>
+        <li><a href="#children">Children's Privacy</a></li>
+        <li><a href="#retention-deletion">Data Retention &amp; Data Deletion</a></li>
+        <li><a href="#changes">Changes to This Policy</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <section class="section-card" id="who-we-are">
+      <h2><span class="num">1</span> Scope &amp; Developer Info</h2>
+      <p>
+        This Privacy Policy explains how <strong>SideOut Beach Volleyball</strong>
+        (package identifier <code>com.isaakhr.vrvolleyball</code>) handles information when you install or play
+        the application on Meta Quest headsets via the Meta Horizon Store.
+      </p>
+      <p>
+        SideOut Beach Volleyball is developed and published independently by Saka ("we", "us", or "our").
+        We believe you should be able to play beach volleyball on Meta Quest without being tracked, profiled, or monetized
+        through personal data.
+      </p>
+    </section>
+
+    <section class="section-card" id="data-not-collected">
+      <h2><span class="num">2</span> Data We Do Not Collect</h2>
+      <p>
+        SideOut Beach Volleyball does <strong>not</strong> operate user accounts, cloud servers, advertising networks,
+        or remote telemetry pipelines. Specifically, the application does <strong>not</strong> collect, transmit to us,
+        sell, or share:
+      </p>
+      <ul>
+        <li><strong>Personal identifiers:</strong> No real names, usernames, email addresses, phone numbers, Meta user IDs, or advertising IDs.</li>
+        <li><strong>Analytics, ads, or crash-reporting telemetry:</strong> No third-party analytics SDKs, ad SDKs, tracking pixels, or automatic crash uploaders.</li>
+        <li><strong>Audio or voice data:</strong> The app does not request microphone permission (<code>RECORD_AUDIO</code>) and does not record or transmit voice chat.</li>
+        <li><strong>Camera, passthrough, or room-scan data:</strong> The app does not access headset cameras, passthrough video, spatial anchors, or room mesh scans.</li>
+        <li><strong>Biometric or extended XR tracking data:</strong> The app does not request or read eye tracking, face tracking, full-body tracking, or bare-hand skeletal tracking data.</li>
+        <li><strong>Location or device contacts:</strong> The app does not access GPS, Wi-Fi location, contacts, photos, or other files outside its private app directory.</li>
+      </ul>
+    </section>
+
+    <section class="section-card" id="local-storage">
+      <h2><span class="num">3</span> Data Stored Locally on Your Device</h2>
+      <p>
+        To remember your preferences and support gameplay features, SideOut Beach Volleyball saves a small set of files
+        strictly inside the application's private storage sandbox on your Meta Quest headset.
+        <strong>None of these files are uploaded automatically.</strong>
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Local File</th>
+              <th>What It Stores</th>
+              <th>Retention</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>comfort.cfg</code></td>
+              <td>Comfort and gameplay preferences (smooth/snap turn, turn speed, vignette level, seated mode, avatar body toggle, last selected game mode, AI difficulty).</td>
+              <td>Until changed, cleared, or uninstalled.</td>
+            </tr>
+            <tr>
+              <td><code>polish.cfg</code></td>
+              <td>Audio and presentation preferences (sound on/off, audio bus volumes, graphics quality tier, calm mode, subtitles toggle, language preference).</td>
+              <td>Until changed, cleared, or uninstalled.</td>
+            </tr>
+            <tr>
+              <td><code>dev.cfg</code></td>
+              <td>Optional gameplay tuning overrides adjusted by the player in the settings menu.</td>
+              <td>Until reset, cleared, or uninstalled.</td>
+            </tr>
+            <tr>
+              <td><code>bot_profiles.json</code></td>
+              <td>AI opponent and partner win/loss records and tactical adaptation offsets across matches. Contains no personal information.</td>
+              <td>Until cleared or uninstalled.</td>
+            </tr>
+            <tr>
+              <td><code>skill_stats.jsonl</code></td>
+              <td>Anonymous per-point volleyball touch counts (serve, receive, set, attack, block, dig) labeled only by generic roles (<code>you</code>, <code>partner</code>, <code>opp1</code>, <code>opp2</code>) and local timestamps.</td>
+              <td>Rolling local cap (~2 MB); overwritten automatically when exceeded.</td>
+            </tr>
+            <tr>
+              <td><code>match_log.txt</code></td>
+              <td>Local match and performance diagnostic log (app build number, rally/point outcomes, frame rate, draw-call counts, and instantaneous head look angle). Contains no names, IDs, or IP addresses.</td>
+              <td>Rolling local cap (~1 MB); overwritten automatically when exceeded.</td>
+            </tr>
+            <tr>
+              <td><code>s2_log.txt</code> <em>(only if optional direct play is enabled)</em></td>
+              <td>Local connection diagnostics (timestamps, connection state, round-trip latency, and target host IP if joining a peer).</td>
+              <td>Created only when optional direct multiplayer is configured locally; deleted when cleared or uninstalled.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The app also reads your headset's system locale locally (when language is set to <strong>Auto</strong>) solely
+        to choose English or Spanish menu text. Your locale is never transmitted off the device.
+      </p>
+    </section>
+
+    <section class="section-card" id="xr-inputs">
+      <h2><span class="num">4</span> Headset &amp; Controller Input Processing</h2>
+      <p>
+        SideOut Beach Volleyball uses OpenXR to read real-time 6DoF headset position/orientation and left/right Touch
+        controller poses, velocities, and button presses. This motion data is processed locally in memory to render
+        your view, move your player on the court, detect serves, bumps, sets, spikes, and blocks, and trigger controller
+        haptics.
+      </p>
+      <p>
+        Head and controller motion data is <strong>never</strong> recorded into persistent profiles or sent to developer
+        servers.
+      </p>
+    </section>
+
+    <section class="section-card" id="multiplayer">
+      <h2><span class="num">5</span> Optional Multiplayer &amp; Network Data</h2>
+      <p>
+        The Quest app declares Android's standard <code>INTERNET</code> permission solely to support optional
+        peer-to-peer online play.
+      </p>
+      <ul>
+        <li><strong>Offline by default:</strong> During normal solo play against AI or practice with the ball machine, SideOut Beach Volleyball makes <strong>no network connections</strong>.</li>
+        <li><strong>Direct peer-to-peer sessions (ENet over UDP port 24561):</strong> When optional direct multiplayer is enabled between two players, devices connect directly to each other without passing through any developer-operated game server, matchmaking service, or relay.</li>
+        <li><strong>IP address visibility:</strong> Because peer-to-peer sessions connect directly between host and guest, your device's IP address is necessarily visible to the peer you choose to connect with during that session. We do not collect, log, or receive your IP address.</li>
+        <li><strong>Gameplay packets only:</strong> During an active peer-to-peer session, the app transmits only ephemeral gameplay state directly between peers: ball position/velocity/spin, hit events, clock sync pings, scoreboard/referee state, AI bot positions, and transient head position, head yaw, and hand positions (so the other player can see your avatar). No voice audio or account data is transmitted.</li>
+      </ul>
+      <div class="callout">
+        <strong>Tip for direct connections:</strong> Only connect directly to hosts or peers you know and trust, as direct
+        peer-to-peer networking exposes your IP address to the connected peer.
+      </div>
+    </section>
+
+    <section class="section-card" id="platform-third-parties">
+      <h2><span class="num">6</span> Meta Platform &amp; Third Parties</h2>
+      <p>
+        SideOut Beach Volleyball is built with the open-source Godot Engine and the Godot OpenXR Vendors loader for Meta
+        Quest. It does not bundle third-party advertising, analytics, or social tracking SDKs.
+      </p>
+      <p>
+        Your Meta Quest headset, Meta Horizon OS, and the Meta Horizon Store are operated independently by
+        Meta Platforms Technologies, LLC under Meta's own terms and Privacy Policy. We do not control how Meta collects
+        or processes platform-level data (such as store purchases, headset diagnostics, or Meta account information),
+        and we do not receive personal data about you from Meta.
+      </p>
+    </section>
+
+    <section class="section-card" id="children">
+      <h2><span class="num">7</span> Children's Privacy</h2>
+      <p>
+        SideOut Beach Volleyball does not knowingly collect personal information from children under the age of 13
+        (or the applicable age of digital consent in your jurisdiction). Because the app has no user accounts, no
+        online profiles, no voice chat, and no developer data collection servers, no personal information from children
+        is collected or stored by us.
+      </p>
+      <p>
+        If you are a parent or guardian and believe a child has voluntarily sent us personal information by email
+        (for example, in a support inquiry or manually exported diagnostic log), please contact us at
+        <a href="mailto:SideoutBeachVolleyballvr@gmail.com">SideoutBeachVolleyballvr@gmail.com</a> and we will promptly delete that correspondence.
+      </p>
+    </section>
+
+    <section class="section-card" id="retention-deletion">
+      <h2><span class="num">8</span> Data Retention &amp; Data Deletion</h2>
+      <p>
+        We do not maintain any remote database or cloud storage containing your personal data. All app settings, AI bot
+        profiles, gameplay statistics, and local diagnostic logs reside exclusively on your Meta Quest headset.
+      </p>
+
+      <h3>How to Delete All On-Device Game Data</h3>
+      <p>You can permanently delete all data stored by SideOut Beach Volleyball at any time directly on your headset:</p>
+      <ol>
+        <li>Open <strong>Settings</strong> on your Meta Quest headset and go to <strong>Storage</strong>.</li>
+        <li>Select <strong>SideOut Beach Volleyball</strong> and choose <strong>Delete App Data</strong> (or uninstall the app from your Library).</li>
+      </ol>
+      <p>
+        Clearing app data or uninstalling the app immediately and permanently removes every local configuration file,
+        bot profile, skill stat record, and diagnostic log from your device.
+      </p>
+
+      <h3>Deleting Support Emails or Voluntarily Shared Logs</h3>
+      <p>
+        If you have emailed us for support or voluntarily shared a local diagnostic log with us, we retain that
+        correspondence only for as long as needed to troubleshoot your request. To request access to or permanent
+        deletion of any email correspondence or files you sent us:
+      </p>
+      <div class="callout callout-warm">
+        Send an email to <a href="mailto:SideoutBeachVolleyballvr@gmail.com">SideoutBeachVolleyballvr@gmail.com</a> with the subject line
+        <strong>"Data Deletion Request — SideOut Beach Volleyball"</strong> from the email address you used to contact
+        us. We will confirm and permanently delete any correspondence or logs we hold within <strong>30 days</strong>.
+      </div>
+    </section>
+
+    <section class="section-card" id="changes">
+      <h2><span class="num">9</span> Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time — for example, before introducing new online multiplayer
+        room features or platform integrations in future versions of SideOut Beach Volleyball. Any updates will be
+        posted on this page with an updated <strong>Effective Date</strong> at the top. We encourage you to review
+        this page periodically.
+      </p>
+    </section>
+
+    <section class="section-card" id="contact">
+      <h2><span class="num">10</span> Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, your privacy rights, or a data deletion request for
+        <strong>SideOut Beach Volleyball</strong>, please contact us:
+      </p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:SideoutBeachVolleyballvr@gmail.com">SideoutBeachVolleyballvr@gmail.com</a></li>
+        <li><strong>App:</strong> SideOut Beach Volleyball (<code>com.isaakhr.vrvolleyball</code>)</li>
+        <li><strong>Developer:</strong> Saka (Independent Developer)</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 SideOut Beach Volleyball. All rights reserved.</span>
+      <a class="back-link" href="index.html">&larr; Back to SideOut Beach Volleyball</a>
+    </footer>
+  </main>
+</body>
+</html>

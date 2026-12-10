@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B3C49">
+  <meta name="description" content="SideOut Beach Volleyball — Two-hand beach volleyball for Meta Quest. Official Privacy Policy and support info.">
+  <title>SideOut Beach Volleyball</title>
+  <style>
+    :root {
+      --deep-teal: #0B3C49;
+      --deep-teal-dark: #072832;
+      --aqua: #19D3C5;
+      --mango: #FFB627;
+      --flamingo: #FF4F79;
+      --cream: #FFF4E0;
+      --cream-muted: #E3D7C3;
+      --border-gel: rgba(255, 244, 224, 0.24);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      color: var(--cream);
+      background-color: var(--deep-teal-dark);
+      background-image:
+        radial-gradient(circle at 20% 18%, rgba(255, 182, 39, 0.28) 0%, transparent 45%),
+        radial-gradient(circle at 82% 24%, rgba(25, 211, 197, 0.26) 0%, transparent 45%),
+        radial-gradient(circle at 75% 84%, rgba(255, 79, 121, 0.16) 0%, transparent 46%),
+        linear-gradient(180deg, #0D4655 0%, #0B3C49 45%, #072832 100%);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 560px;
+      text-align: center;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(11, 60, 73, 0.93) 26%, rgba(7, 40, 50, 0.98) 100%);
+      border: 1px solid var(--border-gel);
+      border-top: 2px solid rgba(255, 244, 224, 0.45);
+      border-radius: 26px;
+      padding: 36px 28px 30px;
+      box-shadow: 0 20px 46px rgba(4, 22, 28, 0.48);
+    }
+
+    .ball-badge {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: linear-gradient(150deg, #FFE184 0%, var(--mango) 55%, #E88B14 100%);
+      border: 2.5px solid var(--cream);
+      box-shadow: inset 0 7px 12px rgba(255, 255, 255, 0.55), 0 8px 20px rgba(0, 0, 0, 0.32);
+      display: grid;
+      place-items: center;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.8rem, 5vw, 2.35rem);
+      line-height: 1.12;
+      font-weight: 900;
+      letter-spacing: -0.015em;
+      color: var(--cream);
+    }
+
+    .tagline {
+      margin: 0 auto 24px;
+      max-width: 40ch;
+      font-size: 1.03rem;
+      line-height: 1.55;
+      color: var(--cream-muted);
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 800;
+      text-decoration: none;
+      color: var(--deep-teal-dark);
+      background: linear-gradient(180deg, #6CF4EA 0%, var(--aqua) 60%, #12B5A9 100%);
+      border: 1.5px solid rgba(255, 244, 224, 0.65);
+      box-shadow: inset 0 3px 6px rgba(255, 255, 255, 0.6), 0 8px 20px rgba(4, 22, 28, 0.35);
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .cta:hover,
+    .cta:focus-visible {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+
+    .meta {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 244, 224, 0.18);
+      font-size: 0.88rem;
+      color: var(--cream-muted);
+      line-height: 1.6;
+    }
+
+    .meta a {
+      color: var(--aqua);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 700;
+    }
+
+    .meta a:hover,
+    .meta a:focus-visible {
+      color: var(--mango);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      color: #A9F7F0;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="ball-badge" aria-hidden="true">
+      <svg viewBox="0 0 48 48" width="46" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="24" r="20" stroke="#0B3C49" stroke-width="2.8" fill="#FFB627"/>
+        <path d="M9 14C17 17 24 23 27 43" stroke="#0B3C49" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M18 5C25 13 30 22 31 41" stroke="#0B3C49" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M6 27C16 24 29 21 42 15" stroke="#0B3C49" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M22 4C28 11 36 16 44 23" stroke="#0B3C49" stroke-width="2.5" stroke-linecap="round"/>
+        <ellipse cx="17" cy="13" rx="6" ry="3" transform="rotate(-24 17 13)" fill="#FFF4E0" fill-opacity="0.65"/>
+      </svg>
+    </div>
+    <h1>SideOut Beach Volleyball</h1>
+    <p class="tagline">
+      Two-hand beach volleyball for Meta Quest. Bump with your forearms, set overhead, and swing to spike.
+    </p>
+    <a class="cta" href="privacy.html">Read Privacy Policy</a>
+    <div class="meta">
+      <div>Meta Horizon Store App ID: <code>com.isaakhr.vrvolleyball</code></div>
+      <div>Support &amp; Privacy Contact: <a href="mailto:SideoutBeachVolleyballvr@gmail.com">SideoutBeachVolleyballvr@gmail.com</a></div>
+    </div>
+  </main>
+</body>
+</html>
